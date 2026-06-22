@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "reactome": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/absolute/path/to/reactome-mcp",
+        "reactome-mcp"
+      ],
+      "env": {}
+    }
+  }
+}

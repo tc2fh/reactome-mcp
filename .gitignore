@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv
+.env
+.env.*
+
+# OS/editor metadata
+.DS_Store
+._*
+
+# Reactome exports (created by download_export at runtime)
+reactome_downloads/
+reactome_downloads*/
